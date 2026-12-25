@@ -2,8 +2,9 @@ module teste
 
 go 1.26.0
 
+require github.com/gofiber/fiber/v3 v3.8.0
+
 require (
-	github.com/gofiber/fiber/v3 v3.8.0 // indirect
 	github.com/gofiber/schema v1.11.4 // indirect
 	github.com/gofiber/utils/v2 v2.6.7 // indirect
 	github.com/google/uuid v1.6.0 // indirect
